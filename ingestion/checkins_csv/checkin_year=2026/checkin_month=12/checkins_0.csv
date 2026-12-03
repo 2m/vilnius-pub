@@ -89,3 +89,62 @@ checkin_id,checkin_date,rating,comment,user_location,beer_name,beer_style,beer_a
 1618892764,2026-12-01,3.5,"","",Radler Pineapple Coconut,Shandy / Radler,2.0,Utenos Alus,Lithuania,Novotel Vilnius Centre
 1618902900,2026-12-02,3.5,"","",Kurkas Keptinis,Historical Beer - Keptinis,5.3,Dundulis,Lithuania,Lokys
 1618903043,2026-12-02,3.0,"","",Cyrulis,Pilsner - Other,4.9,Širvėnos bravoras DUNDULIS,Lithuania,Lokys
+1618940399,2026-12-02,3.3,"",Vilnius,Tanker Golden Hour,Lager - IPL (India Pale Lager),4.9,Tanker Brewery,Estonia,Aquarius Brewery
+1618953761,2026-12-02,3.5,"","",I Mixed Up Beer Festivals,Wheat Beer - Hopfenweisse,5.5,Cockroach Brew,Netherlands,Nisha Craft Capital
+1618954092,2026-12-02,3.5,"","",Penki Mazgai,IPA - New England / Hazy,5.0,Brick by Brick (Raudonų Plytų Alaus Dirbtuvės),Lithuania,Vilniaus oro uostas | Vilnius International Airport (VNO) (Tarptautinis Vilniaus oro uostas)
+1618954664,2026-12-02,3.8,"","",X Years of Nisha,IPA - New England / Hazy,6.5,Browar Rockmill,Poland,Nisha Craft Capital
+1618956733,2026-12-02,4.3,Dry black coffee and a hint of liquorice,"",Van Der Mölder,Stout - Imperial / Double,10.0,Õllenaut,Estonia,Nisha Craft Capital
+1618956987,2026-12-02,4.3,Лёгкий недобёрн,"",Rewired,IPA - Imperial / Double New England / Hazy,8.0,Sudden Death Brewing Co.,Germany,Def Enjoy
+1618957355,2026-12-02,2.5,"","Tampa, FL",Tradiciškas,Lager - Pale,6.0,Volfas Engelman,Lithuania,Radisson Blu Hotel Lietuva
+1618958665,2026-12-02,3.8,"","",Organic Tattoo Lager,Lager - Pale,4.0,Genys Brewing Co.,Lithuania,Cash Lounge Bar
+1618962286,2026-12-02,3.5,"","",DARKness,Dark Ale,5.9,DĖVĖTI,Lithuania,Dėvėti
+1618962831,2026-12-02,4.0,"","",Slojikų Myžalinis,Lager - Pale,4.7,Sakiškės Brewery / Sakiškių Alus,Lithuania,Slojikai
+1618963739,2026-12-02,4.3,"",Kaunas,Kisel: Cucumber And Junpier,Sour - Tomato / Vegetable Gose,4.0,Sofia Electric Brewing ,Bulgaria,Alaus Biblioteka
+1618964614,2026-12-02,3.5,"","Chesham, Bucks.",Musta Vyö Karaokessa,Lager - Dark,5.2,Panimoyhtiö Tuju,Finland,Nisha Craft Capital
+1618965066,2026-12-02,3.5,"",Vilnius,Argo Pilsner,Pilsner - Other,5.0,Argo Brewing Company,Georgia,Georgian House
+1618966263,2026-12-02,4.0,Tamsaus žiemos vakaro atradimas! Labai skanu!,"Vilnius, Lithuania",Affligem Blonde,Belgian Blonde,6.7,Affligem Brouwerij,Belgium,Brussels Mussels
+1618966355,2026-12-02,2.3,"","","Somersby Strawberry & Lime 0,0%",Shandy / Radler,0.0,Carlsberg Polska,Poland,BIG
+1618966421,2026-12-02,3.3,"#1",Vilnius,Pickle Sour Ale,Sour - Tomato / Vegetable Gose,4.3,Sakiškės Brewery / Sakiškių Alus,Lithuania,Omniva paštomatas
+1618968126,2026-12-02,2.8,"#2",Vilnius,New Zealand Hop Harvest Hazy IPA 2026,IPA - New England / Hazy,5.5,Dūmų Brewery,Lithuania,Koala
+1618971052,2026-12-02,4.0,"","",Penki Mazgai,IPA - New England / Hazy,5.0,Brick by Brick (Raudonų Plytų Alaus Dirbtuvės),Lithuania,Sparta Bar
+1618971127,2026-12-02,4.0,"","",First Drop,IPA - Session,4.3,Shepherd Neame,England,Sparta Bar
+1618971503,2026-12-02,3.5,"","",Humulupu IPA,IPA - Session,5.0,Dundulis,Lithuania,Lokys
+1618974689,2026-12-02,3.5,"","",Nuogas Ruonis (Naked Seal),Bière de Champagne / Bière Brut,5.8,Brick by Brick (Raudonų Plytų Alaus Dirbtuvės),Lithuania,Vilniaus oro uostas | Vilnius International Airport (VNO) (Tarptautinis Vilniaus oro uostas)
+1618975925,2026-12-02,3.8,Classic European lager taste,"",Rinktinis,Lager - Pale,5.2,Volfas Engelman,Lithuania,Ac Hotel By Marriott Vilnius
+1618978675,2026-12-02,4.3,"","",Nuogas Ruonis (Naked Seal),Bière de Champagne / Bière Brut,5.8,Brick by Brick (Raudonų Plytų Alaus Dirbtuvės),Lithuania,Tashkent Nr. 1
+1618980160,2026-12-02,4.0,"","",Penki Mazgai,IPA - New England / Hazy,5.0,Brick by Brick (Raudonų Plytų Alaus Dirbtuvės),Lithuania,k2 comedy club
+1618980308,2026-12-02,4.3,"","",Hyper,IPA - New England / Hazy,6.0,Sudden Death Brewing Co.,Germany,Def Enjoy
+1618981902,2026-12-02,3.0,"","",Rinktinis,Lager - Pale,5.2,Volfas Engelman,Lithuania,Radisson Blu Hotel Lietuva
+1618986159,2026-12-02,3.3,"","Chesham, Bucks.",Juodas,Lager - Dark,6.7,Būsi Trečias,Lithuania,Būsi Trečias
+1618987264,2026-12-02,2.8,"","",Lemon Boi,IPA - Fruited,5.0,Tuletorn Brewing,Estonia,Alaus Biblioteka
+1618987835,2026-12-02,4.3,"","",Runaway,Porter - English,5.7,Tetrapod Brewery,Bulgaria,Def Enjoy
+1618988097,2026-12-02,3.5,"","Chesham, Bucks.",APA,Pale Ale - American,5.0,Būsi Trečias,Lithuania,Būsi Trečias
+1618988183,2026-12-02,4.0,"",Vilnius,Hazelnut X Vanilla X Coffee Ice Cream Stout,Stout - Milk / Sweet,9.3,Ārpus Brewing Co.,Latvia,Kava Ledai
+1618988326,2026-12-02,4.0,"Geras WC. Švarus, neapšiktas. Bet negi visi tokie ir bus? 7% ir daugiau?",Vilnius. Lithuania.,Space Needle,IPA - American,7.2,Pike Brewing Company,United States,Satyrikon'o Būdelė
+1618988522,2026-12-02,3.0,"",Vilnius,Impress Mojito,RTD - Mojito,4.4,Premium Distillers (United Beverages Group),Poland,ImpressPages
+1618988915,2026-12-02,3.5,"","Chesham, Bucks.",Joint of Skulls: Toffee English Porter,Porter - English,6.4,AleBrowar,Poland,Nisha Craft Capital
+1618988990,2026-12-02,3.8,"AK #2",Kaunas,Space Needle IPA,IPA - American,7.2,Pike Brewing Company,United States,<@Space>
+1618989283,2026-12-02,2.8,"",Eindhoven,Baltas,Wheat Beer - Hefeweizen,5.2,Vilkmerges Alus,Lithuania,Paslėpti Receptai
+1618989877,2026-12-02,4.0,"",Vilnius,Overloaded Amplifier,Stout - Imperial / Double Pastry,11.6,Sofia Electric Brewing ,Bulgaria,Aquarius Brewery
+1618991057,2026-12-02,2.5,"",Vilnius,Brite Natural Energy + Focus - Raspberry/Mint,Non-Alcoholic - Energy Drink,0.0,Brite Drinks Ltd,England,Aquarius Brewery
+1618992747,2026-12-02,3.8,"",Vilnius,Hop House 13 Lager,Lager - Pale,4.1,Guinness,Ireland,Sparta Bar
+1618993074,2026-12-02,4.5,"","",Earra Generua,IPA - American,6.2,GROSS Brewery & Taproom,Spain,Def Enjoy
+1618993513,2026-12-02,4.5,"",Vilnius,Weihenstephaner Hefeweissbier,Wheat Beer - Hefeweizen,5.4,Bayerische Staatsbrauerei Weihenstephan,Germany,Žvėryno pub
+1618995993,2026-12-02,4.3,"",Vilnius,Steenbrugge Blanche,Wheat Beer - Witbier / Blanche,5.0,Brouwerij Palm,Belgium,Sparta Bar
+1619001371,2026-12-02,3.5,"","",Pilsner Urquell,Pilsner - Czech / Bohemian,4.4,Plzeňský Prazdroj,Czech Republic,Def Enjoy
+1619001572,2026-12-02,4.0,"","",ANIMA,IPA - American,5.1,Volta Brewery,Ukraine,Def Enjoy
+1619002558,2026-12-02,4.0,"",Vilnius ,Pekla,Stout - Irish Dry,4.2,Pilialaukis,Lithuania,Devinkė
+1619004633,2026-12-02,4.5,"",Vilnius,Weihenstephaner Hefeweissbier,Wheat Beer - Hefeweizen,5.4,Bayerische Staatsbrauerei Weihenstephan,Germany,Sparta Bar
+1619005011,2026-12-02,4.3,"",Vilnius,Phantom,IPA - Imperial / Double New England / Hazy,8.0,SOMA Beer,Spain,Def Enjoy
+1619008820,2026-12-02,4.5,"","",Phantom,IPA - Imperial / Double New England / Hazy,8.0,SOMA Beer,Spain,Def Enjoy
+1619008969,2026-12-02,0.5,"","",Soleil Noir,Stout - Imperial / Double,11.5,Les Intenables - Craft Beer,France,Def Enjoy
+1619015240,2026-12-02,0.0,"","Chesham, Bucks.",Bohemijos Tamsusis,Lager - Tmavé (Czech Dark),4.2,Volfas Engelman,Lithuania,Hilton Garden Inn Vilnius City Centre
+1619016612,2026-12-02,4.5,"","",Soleil Noir,Stout - Imperial / Double,11.5,Les Intenables - Craft Beer,France,Def Enjoy
+1619018868,2026-12-02,3.8,"","",Humulupu IPA,IPA - Session,5.0,Dundulis,Lithuania,Gringo Pub
+1619018975,2026-12-02,3.5,"","",Penki Mazgai,IPA - New England / Hazy,5.0,Brick by Brick (Raudonų Plytų Alaus Dirbtuvės),Lithuania,Gringo Pub
+1619022068,2026-12-02,3.5,"","Helsinki, Finland",Alaus Biblioteka | IPA,IPA - New England / Hazy,5.5,Sakiškės Brewery / Sakiškių Alus,Lithuania,Alaus Biblioteka
+1619023491,2026-12-02,3.5,"","",Pilsner Urquell,Pilsner - Czech / Bohemian,4.4,Plzeňský Prazdroj,Czech Republic,Def Enjoy
+1619024178,2026-12-02,4.8,"","",Emerald,IPA - Imperial / Double New England / Hazy,8.7,Lolev Beer,United States,Def Enjoy
+1619034181,2026-12-03,4.0,"","",Tamsusis,Lager - Dark,5.0,Vilkmerges Alus,Lithuania,Courtyard by Marriott Vilnius City Center
+1619034624,2026-12-03,4.0,"","",Craft Sidras,Cider - Traditional / Apfelwein,5.4,Vilkmerges Alus,Lithuania,Courtyard by Marriott Vilnius City Center
+1619041010,2026-12-03,3.0,"","",Californication / Kalifornikacija,Pale Ale - American,4.5,Genys Brewing Co.,Lithuania,Haze Pub
