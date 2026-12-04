@@ -148,3 +148,84 @@ checkin_id,checkin_date,rating,comment,user_location,beer_name,beer_style,beer_a
 1619034181,2026-12-03,4.0,"","",Tamsusis,Lager - Dark,5.0,Vilkmerges Alus,Lithuania,Courtyard by Marriott Vilnius City Center
 1619034624,2026-12-03,4.0,"","",Craft Sidras,Cider - Traditional / Apfelwein,5.4,Vilkmerges Alus,Lithuania,Courtyard by Marriott Vilnius City Center
 1619041010,2026-12-03,3.0,"","",Californication / Kalifornikacija,Pale Ale - American,4.5,Genys Brewing Co.,Lithuania,Haze Pub
+1619082531,2026-12-03,2.8,"",Kaunas,Lemon Boi,IPA - Fruited,5.0,Tuletorn Brewing,Estonia,Alaus Biblioteka
+1619082569,2026-12-03,3.3,"",Kaunas,Madame R. Galle,Farmhouse Ale - Saison,6.2,Fair Isle Brewing,United States,Alaus Biblioteka
+1619082625,2026-12-03,4.0,"",Kaunas,Dūmenis (Smokey),Smoked Beer,6.4,Labietis. Pagan Brews,Latvia,Alaus Biblioteka
+1619082736,2026-12-03,3.8,Lci,"",I See You 2 - Concrete Jungle,IPA - New England / Hazy,6.0,Sudden Death Brewing Co.,Germany,Def Enjoy
+1619085205,2026-12-03,3.5,"","",Kurkas Keptinis,Historical Beer - Keptinis,5.3,Dundulis,Lithuania,Lokys
+1619086874,2026-12-03,3.0,"","",Kalnapilis Original,Lager - Pale,5.0,Kalnapilis Brewery,Lithuania,Plius Plius Plius
+1619087184,2026-12-03,3.0,"","",Humulupu IPA,IPA - Session,5.0,Dundulis,Lithuania,Lokys
+1619088266,2026-12-03,2.0,"","",7 Fridays APA,Pale Ale - American,5.5,7 Fridays,Lithuania,7 Fridays
+1619088311,2026-12-03,4.0,"","",Rinktinis,Lager - Pale,5.2,Volfas Engelman,Lithuania,7 Fridays
+1619088986,2026-12-03,3.5,"","Esbjerg, Denmark",Citra IPA,IPA - American,5.4,Bear & Boar,Lithuania,Beer House
+1619089104,2026-12-03,3.0,"","Esbjerg, Denmark",SUPER 8 Blanche,Wheat Beer - Witbier / Blanche,5.1,Brouwerij Haacht Brasserie,Belgium,Beer House
+1619090717,2026-12-03,3.3,"","Esbjerg, Denmark",Kita Pusė,IPA - White / Wheat,5.5,Dundulis,Lithuania,Beer House
+1619091208,2026-12-03,3.5,"","",National Bohemian,Lager - American,4.5,Pabst Brewing Company,United States,7 Fridays
+1619091711,2026-12-03,3.8,"",Vilnius,Grimbergen Dubbel,Belgian Dubbel,6.5,Brouwerij Alken-Maes,Belgium,Charlie Pizza
+1619093161,2026-12-03,3.8,"Ak #3",Kaunas,Cali Creamin': Orange Creamsicle,Cream Ale,5.0,Mother Earth Brewing Company,United States,California Tapas & Wine
+1619095812,2026-12-03,4.0,"","Helsinki, Finland",Dr. Juice,IPA - New England / Hazy,6.0,Parish Brewing Co.,United States,Nisha Craft Capital
+1619097745,2026-12-03,3.0,"","",Citra IPA,IPA - American,5.4,Bear & Boar,Lithuania,Beer House
+1619098801,2026-12-03,3.3,"","Helsinki, Finland",X Years of Nisha,IPA - New England / Hazy,6.5,Browar Rockmill,Poland,Nisha Craft Capital
+1619098930,2026-12-03,4.0,"",Kaunas,Alaus Biblioteka | NEIPA 2026,IPA - New England / Hazy,5.5,Alaus Biblioteka ,Lithuania,Alaus Biblioteka
+1619100933,2026-12-03,4.5,"","",Nealkoholinis,Lager - Other,0.0,Kalnapilis Brewery,Lithuania,Aspire Lounge
+1619101056,2026-12-03,3.8,"",Kaunas,Domocile,Pale Ale - American,5.0,Sofia Electric Brewing ,Bulgaria,Alaus Biblioteka
+1619101168,2026-12-03,4.8,"","",Make Brains Strong Again,IPA - Imperial / Double New England / Hazy,8.0,Blech.Brut,Germany,Nisha Craft Capital
+1619103735,2026-12-03,4.0,"","",Make Brains Strong Again,IPA - Imperial / Double New England / Hazy,8.0,Blech.Brut,Germany,Nisha Craft Capital
+1619104150,2026-12-03,4.0,"","",Van Der Mölder,Stout - Imperial / Double,10.0,Õllenaut,Estonia,Nisha Craft Capital
+1619104210,2026-12-03,3.0,"","Helsinki, Finland",Make Brains Strong Again,IPA - Imperial / Double New England / Hazy,8.0,Blech.Brut,Germany,Nisha Craft Capital
+1619105008,2026-12-03,4.0,"","",Strawberry Passion Snack,Sour - Fruited Berliner Weisse,4.9,Fruition Brewing,United States,Alaus kolonėlė
+1619105488,2026-12-03,3.5,"","",Žaldoko Nefiltruotas Šviesusis,Lager - Pale,5.2,Rinkuškiai,Lithuania,Amberton Hotel
+1619106926,2026-12-03,3.0,"","",Birra Italiana Premium,Lager - Pale,4.8,Birrificio Angelo Poretti,Italy,Тупичок Тупнячка
+1619109538,2026-12-03,0.0,"","",Bravoro,Lager - Pale,5.2,Volfas Engelman,Lithuania,radisson blue lobby bar
+1619111307,2026-12-03,3.3,"","Helsinki, Finland",One More IPA,IPA - Session,5.0,Nepo Brewing,Poland,Nisha Craft Capital
+1619112517,2026-12-03,3.3,"Nie wiem czemu ale francuskie cydry wytrawne dostępne w marketach smakują wszystkie tak samo, jedynie co to mają różne ciało","",Cidre Artisanal Brut,Cider - Dry,5.0,La Mère Poulard,France,Amberton Hotel
+1619112525,2026-12-03,4.0,"#3",Vilnius,Spiced Rice Lager,Lager - Japanese Rice,4.5,Dūmų Brewery,Lithuania,DayGlow
+1619115204,2026-12-03,3.5,"",Lithuania ,Gilyn į Mišką,Pale Ale - American,4.9,Green Monster Brewery,Lithuania,laiptine
+1619117025,2026-12-03,3.8,"Tasty dark lager with roasty flavour, pleasant aftertaste.","",Tamsi Praeitis (Dark Past),Lager - Dark,4.9,Craft & Draft Brewpub & Whiskey,Lithuania,Craft & Draft
+1619117425,2026-12-03,4.0,"",Vilnius,DDH Nelson Sauvin Session IPA,IPA - Session New England / Hazy,4.5,Ārpus Brewing Co.,Latvia,Aquarius Brewery
+1619117697,2026-12-03,4.0,Сустрэча з ЕПМО/юрыстамі (:,"",Soleil Noir,Stout - Imperial / Double,11.5,Les Intenables - Craft Beer,France,Def Enjoy
+1619118577,2026-12-03,2.8,"",Vilnius,Lime ’Rita (Mixed Drinks),Flavored Malt Beverage,15.0,BuzzBallz,United States,Aquarius Brewery
+1619121952,2026-12-03,4.0,"","",Baltijos,Märzen,5.8,Švyturys,Lithuania,Pusryčių Klubas
+1619123017,2026-12-03,3.3,"",Vilnius,Verdejo - Viura,Wine - Verdejo - Viura,12.5,Hachon,Spain,Hachik Kebab
+1619123032,2026-12-03,3.0,"Piłem chyba dosyć dużo cydrow ale ten to mega dziwny w smaku a pachnie jak by przemysłowy spiral wlali 
+Sam smak na języku nawet rok","",Abaliukas,Cider - Traditional / Apfelwein,5.0,Nisha Craft Artesan Brew,Lithuania,Nisha Craft Capital
+1619123812,2026-12-03,3.5,"","",Grimbergen Dubbel,Belgian Dubbel,6.5,Brouwerij Alken-Maes,Belgium,Katpėdėlė @ Cup
+1619123984,2026-12-03,3.8,"",Vilnius,Baltic,Pale Ale - Other,5.0,Browar Artezan,Poland,Instytut Polski W Wilnie
+1619124136,2026-12-03,3.5,"","","Basically Juice (batch 2) Citra, BRU-1, El Dorado",IPA - New England / Hazy,6.0,White Dog Brewery,Netherlands,Nisha Craft Capital
+1619125242,2026-12-03,4.0,"Ну, як вада - нармалёвая 😅 крыху падобна на мінеральную ваду (:","",Ura+ Limoia,Non-Alcoholic - Sparkling Water,0.0,GROSS Brewery & Taproom,Spain,Def Enjoy
+1619127913,2026-12-03,3.0,"","",Dark Lager,Lager - Dark,4.4,Švyturys,Lithuania,Etno Dvaras
+1619129224,2026-12-03,4.0,Nice imperial stout with notes of coffee and very lightly sweet. Clean at the finish.,"",Van Der Mölder,Stout - Imperial / Double,10.0,Õllenaut,Estonia,Nisha Craft Capital
+1619129241,2026-12-03,3.8,"","",Turn 'n Burn!,IPA - New England / Hazy,6.5,Sudden Death Brewing Co.,Germany,Def Enjoy
+1619129752,2026-12-03,3.5,"",Vilnius,Japanese Rice Lager,Lager - Japanese Rice,5.1,Mikkeller,Denmark,Nisha Craft Capital
+1619129946,2026-12-03,4.0,"",Vilnius,Zero In On Vol. 4,IPA - New England / Hazy,0.5,Browar Gwarek,Poland,Nisha Craft Capital
+1619130080,2026-12-03,4.3,"","",Apyniuotas Sidras,Cider - Hopped,6.3,Sodo sidrinė,Lithuania,Obuolys Ir Bite
+1619136129,2026-12-03,3.0,"","",Templars  Normandy Cider,Cider - Dry,6.0,Bland's Les Noyers Farm Cidery,France,Obuolys Ir Bite
+1619138613,2026-12-03,4.3,"","",Urban Chic,IPA - New England / Hazy,6.0,Sudden Death Brewing Co.,Germany,Alaus kolonėlė
+1619140256,2026-12-03,3.5,"",Vilnius,Rustic Brown Beer,Brown Ale - English,3.6,is/was brewing,United States,Nisha Craft Capital
+1619140716,2026-12-03,3.5,"",Vilnius,Plener Alcohol Free West Coast IPA,IPA - American,0.5,Maryensztadt,Poland,Nisha Craft Capital
+1619141418,2026-12-03,4.0,"","",Kita Pusė,IPA - White / Wheat,5.5,Dundulis,Lithuania,Stalo Teatras
+1619141427,2026-12-03,4.0,Рождественская коровка,Vilnius,Long Thai Double Rainbow Rye W/ Brettanomyces,Farmhouse Ale - Saison,5.1,is/was brewing,United States,Nisha Craft Capital
+1619143099,2026-12-03,3.3,"","",Debesainis,Wheat Beer - Hefeweizen,4.5,Širvėnos bravoras DUNDULIS,Lithuania,Stalo Teatras
+1619144368,2026-12-03,4.0,"","",Strawberry Passion Snack,Sour - Fruited Berliner Weisse,4.9,Fruition Brewing,United States,Alaus kolonėlė
+1619144509,2026-12-03,2.8,"","",BRUSSELS MUSSELS NAMŲ ALUS,Belgian Blonde,6.5,BRUSSELS MUSSELS,Lithuania,Brussels Mussels Centrum
+1619144690,2026-12-03,3.8,3.8,"",Rinktinis Draught,Lager - Pale,5.2,Volfas Engelman,Lithuania,Green Vilnius Hotel
+1619145894,2026-12-03,3.8,"",Vilnius,"Basically Juice (batch 2) Citra, BRU-1, El Dorado",IPA - New England / Hazy,6.0,White Dog Brewery,Netherlands,Nisha Craft Capital
+1619146609,2026-12-03,3.8,"",Vilnius,Steenbrugge Dubbel Bruin,Belgian Dubbel,6.5,Brouwerij Palm,Belgium,Sparta Bar
+1619147325,2026-12-03,2.5,"",Malmö,Ekstra,Lager - Dortmunder / Export,5.2,Švyturys,Lithuania,"VILNIUS Park Plaza Hotel ex CROWNE PLAZA VILNIUS, viešbutis, UAB DRAUGYSTĖS VIEŠBUTIS"
+1619147769,2026-12-03,2.3,"","",Ekstra,Lager - Dortmunder / Export,5.2,Švyturys,Lithuania,"VILNIUS Park Plaza Hotel ex CROWNE PLAZA VILNIUS, viešbutis, UAB DRAUGYSTĖS VIEŠBUTIS"
+1619149647,2026-12-03,3.3,"","Esbjerg, Denmark",Bohemijos Tamsusis,Lager - Tmavé (Czech Dark),4.2,Volfas Engelman,Lithuania,Art City Inn
+1619149760,2026-12-03,4.0,"",Vilnius,Van Der Mölder,Stout - Imperial / Double,10.0,Õllenaut,Estonia,Nisha Craft Capital
+1619152607,2026-12-03,3.5,"","",Dubultais Kviešalus (2024),Bock - Weizendoppelbock,8.0,SIA Valmiermuižas Alus,Latvia,Amberton Hotel
+1619152897,2026-12-03,4.0,"",Minsk,The Finer Points of Bad Behavior Volume XXVIII: Rhubarb & Brettanomyces Lambicus,Fruit Beer,6.1,is/was brewing,United States,Alaus kolonėlė
+1619154039,2026-12-03,4.0,"Oplia. Jau kažkas naujo. Žemė motulė serviruoja saldų, apelsininį 8r dar kreminį :O. Tokio derinio turėčiau nemėgti. Bet kažkodėl jis manes neerzina. Išlakiau per 3 gurkšnius. Nebėr :/.",Vilnius. Lithuania.,Cali Creamin': Orange Creamsicle,Cream Ale,5.0,Mother Earth Brewing Company,United States,Satyrikon'o Būdelė
+1619156556,2026-12-03,3.8,"","",Nefiltruotas,Kellerbier / Zwickelbier,5.0,Kauno Alus,Lithuania,Green Vilnius Hotel
+1619157263,2026-12-03,4.3,"","Austin, TX",Phantom,IPA - Imperial / Double New England / Hazy,8.0,SOMA Beer,Spain,Def Enjoy
+1619157924,2026-12-03,2.8,"Необычно, как несладкий квас",Minsk,La Trappe Nillis 0.0%,Belgian Dubbel,0.0,Bierbrouwerij de Koningshoeven,Netherlands,My Lvivo House
+1619157954,2026-12-03,3.0,"Visiškai vulgaris. Ir be jokių pliusų bir minusų. Tiesiog paprastasis lagerys. Išgėriau ne džiaugsmingai, bet ir ašarų nebuvo.",Vilnius. Lithuania.,Senču,Pilsner - Other,4.5,Tērvetes Alus,Latvia,Satyrikon'o Būdelė
+1619163053,2026-12-03,3.0,Ai visai nebloga hipsterinė ipa.  Kuri visgi vadinasi IPL 😅Dėkui Dunduliui kaip visad.,Vilnius,Tanker Golden Hour,Lager - IPL (India Pale Lager),4.9,Tanker Brewery,Estonia,"Šventykla ""Vidinė Ramybė"""
+1619164964,2026-12-03,4.0,"O šitas tikrai gerutis ! :) IBU 35 ir jaučiasi, ir kvepia neblogai. Ir faina , jog Dundulis užvežė prieš šventes mums nors kažką smagaus . Stay Metal \m/",Vilnius,Trooper,Bitter - Best,4.7,Robinsons Brewery,England,Lietuvos metalistų profesinių sąjungų susivienijimas
+1619169152,2026-12-03,2.5,"",Minsk,Sternburg Non Alcoholic Lager,Lager - Helles,0.5,Sternburg Brauerei,Germany,My Lvivo House
+1619171742,2026-12-03,4.8,Vo. An kiek gerai. Ar čia mano receptoriai šiandien atlaidūs. Ar batch labai sėkmingas pasitaikė. Bet tiesiog grynas kaifas.  Dopaminas liejasi laisvai.,Vilnius. Lithuania.,Kita Pusė,IPA - White / Wheat,5.5,Dundulis,Lithuania,Satyrikon'o Būdelė
+1619175615,2026-12-03,3.8,"",LTU,Lengva BITĖ,Mead - Braggot,5.6,Širvėnos bravoras DUNDULIS,Lithuania,Obuolys Ir Bite
+1619181247,2026-12-03,4.3,"","",Urban Chic,IPA - New England / Hazy,6.0,Sudden Death Brewing Co.,Germany,Alaus kolonėlė
+1619187988,2026-12-04,2.0,"","",Bukowskio Ašara,Lager - Pale,5.0,Švyturys,Lithuania,Bukowski
