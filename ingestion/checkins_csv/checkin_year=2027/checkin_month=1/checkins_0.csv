@@ -1,0 +1,61 @@
+checkin_id,checkin_date,rating,comment,user_location,beer_name,beer_style,beer_abv,brewery_name,brewery_country,venue_name
+1626238734,2027-01-01,5.0,Su naujais visus! Nebūkim idiota!,Vilnius,Idiota,Stout - Russian Imperial,10.5,Trzech Kumpli,Poland,Idioteatras HQ
+1626239521,2027-01-01,3.0,"","",Jogilé,Kvass,0.0,UAB Joalda,Lithuania,Ночлежка на Субачевке
+1626248062,2027-01-01,4.3,Kalėdos išgelbėtos!  Grinčas paskandintas kriauklėje kartu su savo birzgalais.,Vilnius. Lithuania.,Green Monster IPA,IPA - American,6.0,Green Monster Brewery,Lithuania,Sleepy Monster's Cave
+1626250914,2027-01-01,4.5,"","",Bobcat,IPA - Imperial / Double New England / Hazy,8.0,Lolev Beer,United States,Def Enjoy
+1626251349,2027-01-01,4.5,"","",Bobcat,IPA - Imperial / Double New England / Hazy,8.0,Lolev Beer,United States,Def Enjoy
+1626251354,2027-01-01,4.5,"","",Vulture,IPA - Triple New England / Hazy,10.1,Lolev Beer,United States,Def Enjoy
+1626251835,2027-01-01,4.8,"","",Vulture,IPA - Triple New England / Hazy,10.1,Lolev Beer,United States,Def Enjoy
+1626251870,2027-01-01,3.0,"",Kaunas,The Deacon Blended Scotch Whisky,Spirit - Whiskey - Blended,40.0,The Deacon,Scotland,Deacar | Autoservisas
+1626258008,2027-01-01,5.0,Happy New Year! 🎆,"","TRIPLE POTION #3 SUP",IPA - Triple New England / Hazy,10.0,BreWskey,Canada,Def Enjoy
+1626259017,2027-01-01,5.0,"","","TRIPLE POTION #3 SUP",IPA - Triple New England / Hazy,10.0,BreWskey,Canada,Def Enjoy
+1626271881,2027-01-01,4.0,Пячэ,"","САЛЬСА, БАЧАТА, ПУЕРТО-РІКО",Sour - Tomato / Vegetable Gose,4.5,THE WORST BREWERY IN THE WORLD,Ukraine,Def Enjoy
+1626275017,2027-01-01,2.3,"","",Seno Rūsio,Altbier - Traditional,5.4,Rinkuškiai,Lithuania,IKI
+1626275773,2027-01-01,3.0,"",Kaunas,Prosecco,Wine - Glera (Prosecco),11.0,Mionetto,Italy,Montis Magia
+1626276459,2027-01-01,3.8,"","",Savana,IPA - American,6.9,Pilialaukis,Lithuania,Alaus Namai
+1626280508,2027-01-01,4.5,"",Vilnius,Oude Kriek Bio (season 22|23) Blend No. 106,Lambic - Kriek,6.8,Brouwerij 3 Fonteinen,Belgium,Naujamiestis
+1626284682,2027-01-01,4.3,"",Lithuania,"САЛЬСА, БАЧАТА, ПУЕРТО-РІКО",Sour - Tomato / Vegetable Gose,4.5,THE WORST BREWERY IN THE WORLD,Ukraine,Def Enjoy
+1626287283,2027-01-01,3.5,"","",Pilsner Urquell,Pilsner - Czech / Bohemian,4.4,Plzeňský Prazdroj,Czech Republic,Def Enjoy
+1626289059,2027-01-01,4.5,"","",Subzero (PULP),Sour - Smoothie / Pastry,5.0,Elmeleven,Sweden,Def Enjoy
+1626290148,2027-01-01,4.5,"","",Subzero (PULP),Sour - Smoothie / Pastry,5.0,Elmeleven,Sweden,Def Enjoy
+1626298859,2027-01-01,4.3,"","",Pyrotechnic Pleasantries,Wild Ale - American,6.0,Sour Cellars,United States,Def Enjoy
+1626300004,2027-01-01,4.0,Ебальце в точку,"",Pyrotechnic Pleasantries,Wild Ale - American,6.0,Sour Cellars,United States,Def Enjoy
+1626300225,2027-01-01,3.5,"","",Pilsner Urquell,Pilsner - Czech / Bohemian,4.4,Plzeňský Prazdroj,Czech Republic,Def Enjoy
+1626301358,2027-01-01,4.5,"","",NÉBULITH,IPA - Quadruple,11.9,BreWskey,Canada,Def Enjoy
+1626302652,2027-01-01,4.5,"","",Pyrotechnic Pleasantries,Wild Ale - American,6.0,Sour Cellars,United States,Def Enjoy
+1626303387,2027-01-01,4.0,"","",Pyrotechnic Pleasantries,Wild Ale - American,6.0,Sour Cellars,United States,Def Enjoy
+1626307419,2027-01-01,3.8,"","",Pyrotechnic Pleasantries,Wild Ale - American,6.0,Sour Cellars,United States,Def Enjoy
+1626307841,2027-01-01,3.3,"","",Galvė,Pale Ale - Other,5.0,Pilialaukis,Lithuania,Alaus Namai
+1626313160,2027-01-01,4.3,"","",Pyrotechnic Pleasantries,Wild Ale - American,6.0,Sour Cellars,United States,Def Enjoy
+1626313617,2027-01-01,4.0,Хмель заебись,"","Fresh Hop 2026 - West Coast IPA (Citra, Krush, Mosaic & Simcoe)",IPA - American,6.8,Verdant Brewing Co,England,Def Enjoy
+1626314319,2027-01-01,4.0,"","","Fresh Hop 2026 - West Coast IPA (Citra, Krush, Mosaic & Simcoe)",IPA - American,6.8,Verdant Brewing Co,England,Def Enjoy
+1626315068,2027-01-01,4.0,"","","Fresh Hop 2026 - West Coast IPA (Citra, Krush, Mosaic & Simcoe)",IPA - American,6.8,Verdant Brewing Co,England,Def Enjoy
+1626315398,2027-01-01,3.5,"","",Pyrotechnic Pleasantries,Wild Ale - American,6.0,Sour Cellars,United States,Def Enjoy
+1626317862,2027-01-01,4.3,"","",Kalk Iputę Kviečių Lauke,IPA - White / Wheat,5.2,Hipsters GOOD BEER & MORE,Lithuania,Alaus kolonėlė
+1626318787,2027-01-01,4.0,"",Lithuania,Pyrotechnic Pleasantries,Wild Ale - American,6.0,Sour Cellars,United States,Def Enjoy
+1626319106,2027-01-01,4.5,"",Vilnius,Sweet Appalachia,IPA - Imperial / Double New England / Hazy,8.0,Phase Three Brewing,United States,Naujamiestis
+1626320844,2027-01-01,3.8,Ну сахар,"",9 Year Anniversary 12-Month Cognac Barrel Aged Imperial Stout,Stout - Imperial / Double,13.5,Ārpus Brewing Co.,Latvia,Def Enjoy
+1626322735,2027-01-01,4.0,"","",9 Year Anniversary 12-Month Cognac Barrel Aged Imperial Stout,Stout - Imperial / Double,13.5,Ārpus Brewing Co.,Latvia,Def Enjoy
+1626323517,2027-01-01,2.5,"","",Utenos Cherry,Fruit Beer,4.6,Utenos Alus,Lithuania,Downtown Forest
+1626336723,2027-01-01,4.5,"",Lithuania,9 Year Anniversary 12-Month Cognac Barrel Aged Imperial Stout,Stout - Imperial / Double,13.5,Ārpus Brewing Co.,Latvia,Def Enjoy
+1626336980,2027-01-01,4.0,"","",9 Year Anniversary 12-Month Cognac Barrel Aged Imperial Stout,Stout - Imperial / Double,13.5,Ārpus Brewing Co.,Latvia,Def Enjoy
+1626337612,2027-01-01,4.3,"","",Ārpus X Duckpond Cherry X BlackCurrant X Mango X Passionfruit X Vanilla Imperial Sour Ale,Sour - Smoothie / Pastry,7.0,Ārpus Brewing Co.,Latvia,Def Enjoy
+1626338272,2027-01-01,4.3,"","",Ārpus X Duckpond Cherry X BlackCurrant X Mango X Passionfruit X Vanilla Imperial Sour Ale,Sour - Smoothie / Pastry,7.0,Ārpus Brewing Co.,Latvia,Def Enjoy
+1626340540,2027-01-01,0.0,"","",Rinktinis,Lager - Pale,5.2,Volfas Engelman,Lithuania,Downtown Forest
+1626340780,2027-01-01,2.5,"","",Utenos Cherry,Fruit Beer,4.6,Utenos Alus,Lithuania,Downtown Forest
+1626341668,2027-01-01,3.5,"","",MISSION: AMERICAN BOURBON VS RUM,Stout - Imperial / Double,10.0,Hopalaa,Latvia,Def Enjoy
+1626349515,2027-01-01,3.8,"","",Algara,IPA - New England / Hazy,5.5,GROSS Brewery & Taproom,Spain,Def Enjoy
+1626350531,2027-01-01,3.8,"","",Turn 'n Burn!,IPA - New England / Hazy,6.5,Sudden Death Brewing Co.,Germany,Def Enjoy
+1626354698,2027-01-01,3.8,"","",MISSION: AMERICAN BOURBON VS RUM,Stout - Imperial / Double,10.0,Hopalaa,Latvia,Def Enjoy
+1626355052,2027-01-01,3.8,"","",ELEVATION 65,IPA - Other,6.5,Hopalaa,Latvia,Def Enjoy
+1626355096,2027-01-01,3.8,"","",ELEVATION 65,IPA - Other,6.5,Hopalaa,Latvia,Def Enjoy
+1626356151,2027-01-01,3.8,"","",MISSION: AMERICAN BOURBON VS RUM,Stout - Imperial / Double,10.0,Hopalaa,Latvia,Def Enjoy
+1626359060,2027-01-01,4.8,"",Vilnius,Giotto 2024,Stout - Imperial / Double Pastry,12.0,CRAK Brewery,Italy,Naujamiestis
+1626364456,2027-01-01,4.5,"","",9 Year Anniversary 20-Month Bourbon Barrel Aged Vanilla X Coffee Imperial Stout,Stout - Imperial / Double Coffee,13.5,Ārpus Brewing Co.,Latvia,Def Enjoy
+1626373175,2027-01-01,3.8,"","",Wednesday,Barleywine - English,11.0,Tuletorn Brewing,Estonia,Def Enjoy
+1626373582,2027-01-01,4.0,Ну 1000 прабіл,"",9 Year Anniversary 20-Month Bourbon Barrel Aged Vanilla X Coffee Imperial Stout,Stout - Imperial / Double Coffee,13.5,Ārpus Brewing Co.,Latvia,Def Enjoy
+1626376024,2027-01-01,3.5,"","",ELEVATION 65,IPA - Other,6.5,Hopalaa,Latvia,Def Enjoy
+1626376297,2027-01-01,4.3,"",Lithuania,Uogų Uguns,Sour - Fruited Gose,3.2,Nurme,Latvia,Def Enjoy
+1626383166,2027-01-01,3.5,"","",Wednesday,Barleywine - English,11.0,Tuletorn Brewing,Estonia,Def Enjoy
+1626392475,2027-01-01,3.0,"","",Alus Spritz (Ar Enerģijas Dzēriena Garšu),Shandy / Radler,2.7,Tērvetes Alus,Latvia,triper-butas
+1626392630,2027-01-01,1.3,"","",Balta Pinta,Wheat Beer - Hefeweizen,5.0,Volfas Engelman,Lithuania,Dzinsai
