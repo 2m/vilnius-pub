@@ -59,3 +59,108 @@ checkin_id,checkin_date,rating,comment,user_location,beer_name,beer_style,beer_a
 1626383166,2027-01-01,3.5,"","",Wednesday,Barleywine - English,11.0,Tuletorn Brewing,Estonia,Def Enjoy
 1626392475,2027-01-01,3.0,"","",Alus Spritz (Ar Enerģijas Dzēriena Garšu),Shandy / Radler,2.7,Tērvetes Alus,Latvia,triper-butas
 1626392630,2027-01-01,1.3,"","",Balta Pinta,Wheat Beer - Hefeweizen,5.0,Volfas Engelman,Lithuania,Dzinsai
+1626401192,2027-01-01,3.5,"","",Green Monster IPA,IPA - American,6.0,Green Monster Brewery,Lithuania,Vilniaus autobusų stotis
+1626425281,2027-01-01,3.3,"",Vilnius,Bière à l'olive de Nice,Pale Ale - Belgian,5.4,Blue Coast Brewing Company,France,Aquarius Brewery
+1626425517,2027-01-01,4.0,"",Vilnius,Kilkim Žaibu (2026),Spiced / Herbed Beer,4.9,Širvėnos bravoras DUNDULIS,Lithuania,Aquarius Brewery
+1626432798,2027-01-01,4.3,Апошняе летась,"",Wild Cherry Biere De Garde,Farmhouse Ale - Bière de Garde,7.0,Scratch Brewing Company,United States,Alaus kolonėlė
+1626432834,2027-01-01,3.5,"","",Kupfer Alkoholfrei,Lager - Dark,0.5,Winkler Bräu,Germany,Valakupių Psichoterapijos Centras
+1626435243,2027-01-01,4.3,"","",Nuogas Ruonis (Naked Seal),Bière de Champagne / Bière Brut,5.8,Brick by Brick (Raudonų Plytų Alaus Dirbtuvės),Lithuania,Downtown Forest
+1626435302,2027-01-01,3.0,"","",Hell,Lager - Helles,4.9,Klosterbrauerei Weltenburg,Germany,Hell
+1626435382,2027-01-01,3.0,"","Vilnius, Lithuania",Oettinger Hefeweißbier / Weissbier,Wheat Beer - Hefeweizen,4.9,Oettinger Brauerei,Germany,Pilaitės biblioteka
+1626436304,2027-01-01,2.8,"",Vilnius,Biržiečių Gira Spanguolių Skonio,Kvass,0.0,Rinkuškiai,Lithuania,Aquarius Brewery
+1626437027,2027-01-01,3.5,"",Vilnius,Lager Trzech Kumpli,Lager - Pale,5.5,Trzech Kumpli,Poland,Aquarius Brewery
+1626438971,2027-01-01,3.8,Прошлогоднее,"",Wednesday,Barleywine - English,11.0,Tuletorn Brewing,Estonia,Def Enjoy
+1626439173,2027-01-01,2.5,"",Vilnius,Benediktiner Weissbier Alkoholfrei,Wheat Beer - Hefeweizen,0.5,Benediktiner Weissbräu,Germany,Aquarius Brewery
+1626442290,2027-01-01,3.3,"",Kaunas,Kvietinis,Wheat Beer - Hefeweizen,5.0,Vilniaus Alus,Lithuania,Šnekutis
+1626443959,2027-01-01,4.0,"","Vilnius, Lithuania",Citra IPA,IPA - American,5.4,Bear & Boar,Lithuania,Pilaitės biblioteka
+1626444866,2027-01-01,3.5,"",Riga,Tauras Gira Nefiltruota,Kvass,0.1,Kalnapilis Brewery,Lithuania,Gediminas’ Tower of the Upper Castle (Gedimino Pilies Bokštas)
+1626446960,2027-01-01,3.0,What better way to commemorate 2027 starting than to do what I do best,"",Gubernija Karamelinis Tamsusis Elis / Caramel Brown Ale,Brown Ale - English,5.9,Gubernija Brewery,Lithuania,Lokys
+1626447154,2027-01-01,3.0,Having brown ale at a medieval style restaurant got me feeling a certain way,"",Gubernija Karamelinis Tamsusis Elis / Caramel Brown Ale,Brown Ale - English,5.9,Gubernija Brewery,Lithuania,Lokys
+1626449987,2027-01-01,2.5,Samagons!,Riga,Suktinis,Mead - Other,50.0,Lietuviškas Midus,Lithuania,Grey
+1626451112,2027-01-01,3.0,"",Riga,Bėganti Kopa (Running Dune),Wheat Beer - Witbier / Blanche,4.5,Brick by Brick (Raudonų Plytų Alaus Dirbtuvės),Lithuania,Grey
+1626451874,2027-01-01,0.0,"",Vilnius,1664 Blanc,Wheat Beer - Witbier / Blanche,5.0,Brasseries Kronenbourg,France,Čili Pica
+1626453222,2027-01-01,2.8,"","",Kalnapilis Original,Lager - Pale,5.0,Kalnapilis Brewery,Lithuania,Grill London
+1626453381,2027-01-01,4.3,"",Minsk,Even Sharks Need Water (ESNW) 2026,IPA - New England / Hazy,6.5,Verdant Brewing Co,England,Nisha Craft Capital
+1626457589,2027-01-01,4.3,"",Minsk,That's Next!,IPA - Imperial / Double New England / Hazy,7.8,Browar Rockmill,Poland,Nisha Craft Capital
+1626458328,2027-01-01,3.8,"",Riga,A(LT)bier 2026,Altbier - Traditional,4.7,Dūmų Brewery,Lithuania,Alaus Biblioteka
+1626461233,2027-01-01,2.5,"","",Memelio Šventinis - Memel Festbier,Festbier,5.8,Etno Dvaras,Lithuania,Etno dvaras
+1626461576,2027-01-01,4.3,"",Minsk,Crazy Hazy Daze,IPA - New England / Hazy,6.4,Mount Brewing Co ,New Zealand,Nisha Craft Capital
+1626461882,2027-01-01,4.0,"",Riga,Chanterelle,Farmhouse Ale - Bière de Garde,6.5,Scratch Brewing Company,United States,Alaus Biblioteka
+1626463590,2027-01-01,3.0,"","",The Matrix - RED PILL,Mead - Braggot,3.5,Mad Scientist,Hungary,Obuolys Ir Bite
+1626464642,2027-01-01,4.0,"","",Crazy Hazy Daze,IPA - New England / Hazy,6.4,Mount Brewing Co ,New Zealand,Nisha Craft Capital
+1626469484,2027-01-01,2.8,"","",Debesainis,Wheat Beer - Hefeweizen,4.5,Širvėnos bravoras DUNDULIS,Lithuania,Nisha Craft Capital
+1626470042,2027-01-01,4.5,"",Minsk,Catch Up! Chili Hot Sauce BA,Sour - Tomato / Vegetable Gose,10.0,Anderson's Brewery,Estonia,Nisha Craft Capital
+1626470699,2027-01-01,3.5,"",Kaposvár ,Midus,Mead - Session / Short,6.0,Lietuviškas Midus,Lithuania,Šnekutis
+1626470885,2027-01-01,3.5,"",Kaposvár ,Vilniaus Sidras (Pear),Cider - Perry / Poiré,6.0,Vilniaus Alus,Lithuania,Šnekutis
+1626471211,2027-01-01,5.0,"","",Dubults IPA,IPA - American,7.2,Dundulis,Lithuania,Republic No.4
+1626471267,2027-01-01,3.8,Nice porter with coffee and chocolate notes but also hoppy,"",Export India Porter Talus,Porter - India Export,5.6,The Kernel Brewery,England,Nisha Craft Capital
+1626476755,2027-01-01,4.8,"Wow! Gose with 10%.
+Super tomato flavour, salty and crazy spicy.
+Very long lasting and intense with a light body","",Catch Up! Chili Hot Sauce BA,Sour - Tomato / Vegetable Gose,10.0,Anderson's Brewery,Estonia,Nisha Craft Capital
+1626477072,2027-01-01,5.0,Spicy but absolutely amazing! 😍,"",Catch Up! Chili Hot Sauce BA,Sour - Tomato / Vegetable Gose,10.0,Anderson's Brewery,Estonia,Nisha Craft Capital
+1626477567,2027-01-01,4.0,"Nice mouth feeling, slim body but balanced.","",Crazy Hazy Daze,IPA - New England / Hazy,6.4,Mount Brewing Co ,New Zealand,Nisha Craft Capital
+1626482108,2027-01-01,3.8,"",Kaposvár ,Two Liberties / Dvi Laisvės,IPA - American,6.0,Genys Brewing Co.,Lithuania,Šnekutis
+1626483998,2027-01-01,4.0,"","",Hefe-Weißbier / Hefe-Weizen / Weissbier,Wheat Beer - Hefeweizen,5.5,Paulaner Brauerei,Germany,Grey
+1626484519,2027-01-01,3.0,"",Deutschland,Ekstra,Lager - Dortmunder / Export,5.2,Švyturys,Lithuania,Etno Dvaras
+1626484915,2027-01-01,3.5,"",Deutschland,Baltas (White),Wheat Beer - Hefeweizen,5.0,Švyturys,Lithuania,Etno Dvaras
+1626485296,2027-01-01,3.0,"",Deutschland,Baltijos,Märzen,5.8,Švyturys,Lithuania,Etno Dvaras
+1626486133,2027-01-01,3.5,"Thin thin body, boozy, sweet and chocolate. Easy drinkable for a barley wine but dangerous","",2 Year Aged Brewer's Reserve Bourbon Barrel Barleywine,Barleywine - American,14.5,Central Waters Brewing Company,United States,Nisha Craft Capital
+1626489476,2027-01-01,0.0,Šitą iš čerkos ragauju. Kitaip niekaip. Neužsiversi bokalo. Koncentruotų skonių jūra.,Vilnius. Lithuania.,Bourbon Barrel Brick Kiln (2020),Barleywine - English,13.0,Jackie O’s Brewery,United States,Po Bačka
+1626490172,2027-01-01,4.5,"","",Moon Rebooted,Cider - Other Fruit,3.0,Sheng Craft Beer (山乘酿造),China / People's Republic of China,Nisha Craft Capital
+1626490537,2027-01-01,4.0,"","",Moon Rebooted,Cider - Other Fruit,3.0,Sheng Craft Beer (山乘酿造),China / People's Republic of China,Nisha Craft Capital
+1626490664,2027-01-01,4.0,"","",Catch Up! Chili Hot Sauce BA,Sour - Tomato / Vegetable Gose,10.0,Anderson's Brewery,Estonia,Nisha Craft Capital
+1626491144,2027-01-01,4.0,"","",Catch Up! Chili Hot Sauce BA,Sour - Tomato / Vegetable Gose,10.0,Anderson's Brewery,Estonia,Nisha Craft Capital
+1626493038,2027-01-01,3.5,"","",That's Next!,IPA - Imperial / Double New England / Hazy,7.8,Browar Rockmill,Poland,Nisha Craft Capital
+1626494609,2027-01-01,0.0,"","",Bėganti Kopa (Running Dune),Wheat Beer - Witbier / Blanche,4.5,Brick by Brick (Raudonų Plytų Alaus Dirbtuvės),Lithuania,Marinara Pizzeria
+1626502546,2027-01-01,3.8,"",Kaunas,Boarding: Seychelles,IPA - Fruited,6.5,Funky Fluid,Poland,Ratonda Centrum Hotels
+1626505891,2027-01-01,4.5,"","",Miežinis,Lager - Pale,4.7,Biržų Alus ,Lithuania,Žemaičių Ąsotis
+1626506150,2027-01-01,3.5,"","",Miežinis,Lager - Pale,4.7,Biržų Alus ,Lithuania,Molinis Ąsotis
+1626507726,2027-01-01,3.0,"",Vilnius,Sans X Alcool,Wine - Other,0.0,Freixenet,Spain,A&A alcoholics (architecture studio)
+1626507981,2027-01-01,3.5,"",Vilnius,Klasika Tarchun,Non-Alcoholic - Soda - Craft,0.0,Selita,Lithuania,"MODERNI KLASIKA, UAB"
+1626508599,2027-01-01,3.8,"",Vilnius,Rhapsody,IPA - Cold,7.0,Green Head,Poland,Vilniaus koncertų ir sporto rūmai
+1626509009,2027-01-01,3.5,"","",Bockroach,Bock - Single / Traditional,7.2,Cockroach Brew,Netherlands,Nisha Craft Capital
+1626512084,2027-01-01,3.5,"",Brouwer @Brouwerij Heidehop,Bėganti Kopa (Running Dune),Wheat Beer - Witbier / Blanche,4.5,Brick by Brick (Raudonų Plytų Alaus Dirbtuvės),Lithuania,The Portobello
+1626512634,2027-01-01,3.5,"Eerste biertje in Vilnius, smullen!","",Ekstra,Lager - Dortmunder / Export,5.2,Švyturys,Lithuania,Casa Della Pasta
+1626512907,2027-01-01,3.5,Eerste biertje van 2027. Gelukkig nieuwjaar untappd vrienden. Vanuit het prachtige Vilnius🇱🇹,"",Ekstra,Lager - Dortmunder / Export,5.2,Švyturys,Lithuania,Casa Della Pasta
+1626512982,2027-01-01,3.5,"",Brouwer @Brouwerij Heidehop,Humulupu IPA,IPA - Session,5.0,Dundulis,Lithuania,The Portobello
+1626513103,2027-01-01,3.5,"",Kaunas,Stowford Press - Crisp Apple Cider,Cider - Other,4.5,Westons Cider,England,Pressera
+1626514043,2027-01-01,4.0,Tasty,London & Riga,A(LT)bier 2026,Altbier - Traditional,4.7,Dūmų Brewery,Lithuania,Alaus Biblioteka
+1626515536,2027-01-01,3.5,"",Vilnius,Winter Welcome Ale,Winter Ale,6.0,Samuel Smith,England,Nisha Craft Capital
+1626515794,2027-01-01,4.5,"","",Even Sharks Need Water (ESNW) 2026,IPA - New England / Hazy,6.5,Verdant Brewing Co,England,Nisha Craft Capital
+1626515994,2027-01-01,3.5,"","",Winter Welcome Ale,Winter Ale,6.0,Samuel Smith,England,Nisha Craft Capital
+1626516021,2027-01-01,4.5,"",Vilnius,Even Sharks Need Water (ESNW),IPA - New England / Hazy,6.5,Verdant Brewing Co,England,Nisha Craft Capital
+1626518028,2027-01-01,3.3,"","",Vilkmerges Nefiltruotas,Lager - Other,5.0,Vilkmerges Alus,Lithuania,Ukmergės gatvė
+1626518181,2027-01-01,3.3,"","",Vilkmerges Premium Nefiltruotas,Kellerbier / Zwickelbier,5.2,Vilkmerges Alus,Lithuania,vilnius-ukmerge
+1626518340,2027-01-01,2.8,"","",Vilkmerges Premium Nefiltruotas,Kellerbier / Zwickelbier,5.2,Vilkmerges Alus,Lithuania,Mikalo House
+1626519361,2027-01-01,3.0,Chanterelles? Not as i know them!,London & Riga,Chanterelle,Farmhouse Ale - Bière de Garde,6.5,Scratch Brewing Company,United States,Alaus Biblioteka
+1626520317,2027-01-01,3.5,"",Deutschland,Penki Mazgai,IPA - New England / Hazy,5.0,Brick by Brick (Raudonų Plytų Alaus Dirbtuvės),Lithuania,Novotel Vilnius Centre
+1626520803,2027-01-01,4.0,"Excellent, sweet fruity number with nice bitter hops to balance",London & Riga,Hop Selection - Trifecta,IPA - New England / Hazy,6.5,Sudden Death Brewing Co.,Germany,Alaus Biblioteka
+1626522987,2027-01-01,3.8,"","",Crazy Hazy Daze,IPA - New England / Hazy,6.4,Mount Brewing Co ,New Zealand,Nisha Craft Capital
+1626523534,2027-01-01,3.8,"","",The Matrix - RED PILL,Mead - Braggot,3.5,Mad Scientist,Hungary,Obuolys Ir Bite
+1626524103,2027-01-01,4.0,"","","Cosmeadpolitan, Honey!",Mead - Melomel,6.0,Malmö Meadery,Sweden,Obuolys Ir Bite
+1626524360,2027-01-01,3.8,"",Vilnius,Bockroach,Bock - Single / Traditional,7.2,Cockroach Brew,Netherlands,Nisha Craft Capital
+1626524996,2027-01-01,4.5,"","Vilnius, Lithuania",Aitvaras,Wheat Beer - American Pale Wheat,4.8,Dundulis,Lithuania,Etmonų Špunka
+1626525163,2027-01-01,2.8,"","",Humulupu IPA,IPA - Session,5.0,Dundulis,Lithuania,DonSimon
+1626527830,2027-01-01,4.0,"",Vilnius,Crazy Hazy Daze,IPA - New England / Hazy,6.4,Mount Brewing Co ,New Zealand,Nisha Craft Capital
+1626528106,2027-01-01,3.5,"","",Bockroach,Bock - Single / Traditional,7.2,Cockroach Brew,Netherlands,Nisha Craft Capital
+1626530145,2027-01-01,3.8,"",Brouwer @Brouwerij Heidehop,Penki Mazgai,IPA - New England / Hazy,5.0,Brick by Brick (Raudonų Plytų Alaus Dirbtuvės),Lithuania,La Birra
+1626536227,2027-01-01,3.5,"","",Pirat Radio,Pale Ale - New England / Hazy,4.6,Inne Beczki,Poland,WD40 Radio
+1626537165,2027-01-01,3.3,"","",Devyniaragio  2026,Historical Beer - Gruit / Ancient Herbed Ale,5.9,Dundulis,Lithuania,Bajorų kalvų fontanas
+1626538096,2027-01-01,3.5,"","",Origin IPA,IPA - New England / Hazy,5.8,Basker Brewing Co.,Lithuania,Bajorų kalvų fontanas
+1626539172,2027-01-01,4.0,"","",Rainbows Sold Separately,IPA - Triple New England / Hazy,10.0,White Dog Brewery,Netherlands,Nisha Craft Capital
+1626539558,2027-01-01,3.3,Rather thin porter,London & Riga,Porteris Black Beer,Porter - Baltic,6.0,Aukštaitijos Bravorai,Lithuania,Naujamiestis
+1626540364,2027-01-01,4.0,"",Vilnius,5 Golden Rings (2025),Belgian Strong Golden Ale,11.7,The Bruery,United States,Nisha Craft Capital
+1626541037,2027-01-01,3.8,"","",5 Golden Rings (2024),Belgian Strong Golden Ale,11.7,The Bruery,United States,Nisha Craft Capital
+1626541226,2027-01-01,2.0,Tastes like dentist appointment,Vilnius,Rainbows Sold Separately,IPA - Triple New England / Hazy,10.0,White Dog Brewery,Netherlands,Nisha Craft Capital
+1626545229,2027-01-01,4.0,Kwasinam GRANDą atsakingai !!  Skonis puikus! Kaip geras pigus saldus vynelis. Ir ko norėt...juk skirtas TIK exportui Prancūzijon ir Portugalijon..O ten perka ....,Vilnius,Grand 95,Lager - Strong,9.5,Gubernija Brewery,Lithuania,Grand Central
+1626546679,2027-01-01,3.5,"",Kaposvár ,Dark Fruit,Cider - Other Fruit,4.0,Magners Irish Cider,Ireland,Hotel Zemaites Vilnius
+1626547057,2027-01-01,3.0,"",Kaposvár ,1410 Lager/Šviesusis,Lager - Pale,5.3,Volfas Engelman,Lithuania,Hotel Zemaites Vilnius
+1626556046,2027-01-01,3.5,Spannende kwartfinale met een goed biertje,"",Keturi Vėjai (Four Winds),Kölsch,4.9,Brick by Brick (Raudonų Plytų Alaus Dirbtuvės),Lithuania,Piano Man Bar
+1626560137,2027-01-01,3.8,Heerlijk fris,"",Keturi Vėjai (Four Winds),Kölsch,4.9,Brick by Brick (Raudonų Plytų Alaus Dirbtuvės),Lithuania,Piano Man Bar
+1626563257,2027-01-01,4.5,"","",Booker's Bourbon Teotihuacan (2022),Stout - Imperial / Double,12.3,Barreled Souls Brewing Company,United States,Nisha Craft Capital
+1626563986,2027-01-01,0.0,"","",Utenos Cherry,Fruit Beer,4.6,Utenos Alus,Lithuania,Downtown Forest
+1626564352,2027-01-01,3.8,"","",Blackthorn Dry,Cider - Dry,5.0,Blackthorn,England,Fresh | Blow Dry Bar
+1626578404,2027-01-02,2.8,"","",Tradiciškas,Lager - Pale,6.0,Volfas Engelman,Lithuania,Downtown Forest
+1626578440,2027-01-02,4.8,"",Vilnius,Booker's Bourbon Teotihuacan (2022),Stout - Imperial / Double,12.3,Barreled Souls Brewing Company,United States,Nisha Craft Capital
+1626599267,2027-01-02,3.8,"",Vilnius,Guinness Draught,Stout - Irish Dry,4.2,Guinness,Ireland,Piano Man Bar
+1626615403,2027-01-02,5.0,"","",Join the Dots Ice Cream Sour,Sour - Smoothie / Pastry,6.0,One Drop Brewing Co,Australia,dot.pilates
